@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="header-title header-desc">
+  <title id="header-title">Robin Shrestha — Software Engineer</title>
+  <desc id="header-desc">Software Engineer focused on backend systems, enterprise workflow automation, and full-stack web applications.</desc>
+  <defs>
+    <radialGradient id="wash" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 -48) scale(640 240)">
+      <stop offset="0%" stop-color="#e7a88a" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#e7a88a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    :root {
+      --bg: #131210;
+      --bg-raised: #1c1a17;
+      --ink: #f4efe6;
+      --muted: #c2b8aa;
+      --line: #34302a;
+      --accent: #e7a88a;
+      --accent-text: #f0b89a;
+      --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Liberation Serif", Georgia, serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Liberation Sans", Arial, sans-serif;
+      --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono", "Liberation Mono", Menlo, Consolas, monospace;
+    }
+    .canvas { fill: var(--bg); }
+    .frame { fill: none; stroke: var(--line); stroke-width: 1; }
+    .top-rule { stroke: var(--ink); stroke-width: 1; }
+    .accent-bar { fill: var(--accent); }
+    .divider { stroke: var(--line); stroke-width: 1; }
+    .kicker {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      fill: var(--accent-text);
+    }
+    .handle {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.10em;
+      fill: var(--muted);
+    }
+    .heading {
+      font-family: var(--serif);
+      font-size: 56px;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+      fill: var(--ink);
+    }
+    .subtitle {
+      font-family: var(--sans);
+      font-size: 16.5px;
+      font-weight: 400;
+      fill: var(--muted);
+    }
+  </style>
+  <rect class="canvas" x="0" y="0" width="960" height="220" rx="0" />
+  <rect x="0" y="0" width="960" height="220" fill="url(#wash)" rx="0" />
+  <rect class="frame" x="0.5" y="0.5" width="959" height="219" rx="0" />
+  <line class="top-rule" x1="0" y1="0.5" x2="960" y2="0.5" />
+  <rect class="accent-bar" x="0" y="0" width="3" height="220" rx="0" />
+
+  <text class="kicker" x="48" y="60">SOFTWARE ENGINEER · B.S. COMPUTER SCIENCE</text>
+  <text class="handle" x="912" y="60" text-anchor="end">@R03IEN</text>
+  <text class="heading" x="46" y="126">Robin Shrestha</text>
+  <line class="divider" x1="48" y1="148" x2="912" y2="148" />
+  <text class="subtitle" x="48" y="178">Backend Systems, Enterprise Workflow Automation &amp; Full-Stack Web Applications</text>
+</svg>

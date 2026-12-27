@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="56" viewBox="0 0 960 56" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Robin Shrestha — robinshrestha.com</title>
+  <style>
+    :root {
+      --bg: #131210;
+      --ink: #f4efe6;
+      --muted: #c2b8aa;
+      --line: #34302a;
+      --accent: #e7a88a;
+      --accent-text: #f0b89a;
+      --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono", "Liberation Mono", Menlo, Consolas, monospace;
+    }
+    .canvas { fill: var(--bg); }
+    .frame { fill: none; stroke: var(--line); stroke-width: 1; }
+    .top-rule { stroke: var(--ink); stroke-width: 1; }
+    .accent-bar { fill: var(--accent); }
+    .name {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      fill: var(--ink);
+    }
+    .colophon {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      fill: var(--accent-text);
+    }
+  </style>
+  <rect class="canvas" x="0" y="0" width="960" height="56" rx="0" />
+  <rect class="frame" x="0.5" y="0.5" width="959" height="55" rx="0" />
+  <line class="top-rule" x1="0" y1="0.5" x2="960" y2="0.5" />
+  <rect class="accent-bar" x="0" y="0" width="3" height="56" rx="0" />
+
+  <text class="name" x="28" y="32">ROBIN SHRESTHA</text>
+  <text class="colophon" x="932" y="32" text-anchor="end">ROBINSHRESTHA.COM · GITHUB.COM/R03IEN</text>
+</svg>
